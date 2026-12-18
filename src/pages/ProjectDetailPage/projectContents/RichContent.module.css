@@ -88,12 +88,11 @@
   content: "";
   position: absolute;
   left: 8px;
-  top: 20px;
-  width: 8px;
-  height: 8px;
+  top: 21px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(217, 115, 45, 0.18);
+  background: var(--ink-soft);
 }
 
 .featureList strong {

@@ -4,7 +4,6 @@ export const homeTranslations = {
     welcome: "Bienvenue sur mon Portfolio",
     developer: "Développeur Full-Stack",
     yourName: "Mathieu Raudin",
-    heroTagline: "PHP / Symfony · JavaScript / React — basé à Tampere, Finlande",
     heroProjectsCta: "Voir mes projets",
     heroContactCta: "Me contacter",
     
@@ -35,7 +34,6 @@ export const homeTranslations = {
     welcome: "Welcome to my Portfolio",
     developer: "Full-Stack Developer",
     yourName: "Mathieu Raudin",
-    heroTagline: "PHP / Symfony · JavaScript / React — based in Tampere, Finland",
     heroProjectsCta: "See my projects",
     heroContactCta: "Get in touch",
     

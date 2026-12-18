@@ -1,3 +1,4 @@
+import Project1Content from '../pages/ProjectDetailPage/projectContents/Project1Content';
 import Project2Content from '../pages/ProjectDetailPage/projectContents/Project2Content';
 import Project3Content from '../pages/ProjectDetailPage/projectContents/Project3Content';
 import Project4Content from '../pages/ProjectDetailPage/projectContents/Project4Content';
@@ -50,7 +51,8 @@ export const projects = [
       `${BASE}images/projects/portfolio/portfolio-contact.jpg`,
     ],
 
-    tags: ['React', 'CSS Modules', 'EmailJS'],
+    customContent: Project1Content,
+    tags: ['React', 'Vite', 'Vitest', 'EmailJS'],
 
     githubLink: 'https://github.com/Math011/Portfolio',
 
@@ -75,7 +77,7 @@ export const projects = [
 
     customContent: Project2Content,
 
-    tags: ['Vanilla JS'],
+    tags: ['JavaScript', 'Canvas'],
 
     githubLink: 'https://github.com/Math011/news',
 
@@ -99,7 +101,7 @@ export const projects = [
 
     customContent: Project3Content,
 
-    tags: ['Shell'],
+    tags: ['Shell', 'Docker', 'Symfony', 'PostgreSQL'],
 
     githubLink: 'https://github.com/Math011/docker-symfony-template',
 

@@ -20,14 +20,14 @@ const RichParagraph = ({ html, className }) => (
 
 // Les 8 applications de la stack : besoin, composant openDesk, équivalent
 const STACK = [
-  { icon: '🔐', need: 'project4_need1', component: 'Keycloak / Univention', equivalent: 'Entra ID' },
-  { icon: '📁', need: 'project4_need2', component: 'Nextcloud', equivalent: 'OneDrive / Google Drive' },
-  { icon: '📝', need: 'project4_need3', component: 'Collabora Online', equivalent: 'Office Online / Google Docs' },
-  { icon: '📧', need: 'project4_need4', component: 'Open-Xchange', equivalent: 'Outlook / Gmail' },
-  { icon: '💬', need: 'project4_need5', component: 'Element (Matrix)', equivalent: 'Teams Chat' },
-  { icon: '🎥', need: 'project4_need6', component: 'Jitsi', equivalent: 'Teams / Google Meet' },
-  { icon: '📚', need: 'project4_need7', component: 'XWiki', equivalent: 'SharePoint / Confluence' },
-  { icon: '📋', need: 'project4_need8', component: 'OpenProject', equivalent: 'MS Project / Planner' },
+  { need: 'project4_need1', component: 'Keycloak / Univention', equivalent: 'Entra ID' },
+  { need: 'project4_need2', component: 'Nextcloud', equivalent: 'OneDrive / Google Drive' },
+  { need: 'project4_need3', component: 'Collabora Online', equivalent: 'Office Online / Google Docs' },
+  { need: 'project4_need4', component: 'Open-Xchange', equivalent: 'Outlook / Gmail' },
+  { need: 'project4_need5', component: 'Element (Matrix)', equivalent: 'Teams Chat' },
+  { need: 'project4_need6', component: 'Jitsi', equivalent: 'Teams / Google Meet' },
+  { need: 'project4_need7', component: 'XWiki', equivalent: 'SharePoint / Confluence' },
+  { need: 'project4_need8', component: 'OpenProject', equivalent: 'MS Project / Planner' },
 ];
 
 const FeatureList = ({ prefix, count, t }) => (
@@ -72,7 +72,6 @@ const Project4Content = () => {
             {STACK.map((row) => (
               <tr key={row.component}>
                 <td>
-                  <span className={styles.moduleIcon}>{row.icon}</span>
                   <strong>{t(row.need)}</strong>
                 </td>
                 <td>{row.component}</td>

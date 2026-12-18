@@ -37,7 +37,6 @@ const HomeMenu = ({ progress }) => {
         <p className="heroKicker">{t('welcome')}</p>
         <h1 className="heroName">{t('yourName')}</h1>
         <p className="heroJob">{t('developer')}</p>
-        <p className="heroTagline">{t('heroTagline')}</p>
         <div className="heroActions">
           <Link to="/projects" className="heroButton heroButtonPrimary">
             {t('heroProjectsCta')}

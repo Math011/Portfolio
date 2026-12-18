@@ -151,19 +151,6 @@
 }
 
 /* ---- Hero : accroche + boutons (visibles dès l'arrivée) ---- */
-.heroTagline {
-  font-family: var(--font-sans);
-  font-size: clamp(15px, 1.6vw, 19px);
-  font-weight: 500;
-  color: #fffaf0;
-  display: inline-block;
-  padding: 6px 16px;
-  border-radius: 999px;
-  background: rgba(43, 36, 29, 0.55);
-  backdrop-filter: blur(2px);
-  margin: 18px 0 0;
-}
-
 .heroActions {
   display: flex;
   gap: 14px;
