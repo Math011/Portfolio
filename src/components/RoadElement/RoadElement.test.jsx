@@ -46,9 +46,11 @@ describe('RoadElement menus', () => {
   // ---------------------------------------------------------------------------
   describe('HomeMenu', () => {
 
-    test('does not render before its range starts', () => {
-      const { container } = renderMenu(HomeMenu, 0);
-      expect(container).toBeEmptyDOMElement();
+    test('renders the hero immediately on arrival (progress 0)', () => {
+      renderMenu(HomeMenu, 0);
+      expect(screen.getByRole('heading', { name: /mathieu/i })).toBeInTheDocument();
+      expect(screen.getByRole('link', { name: /projets/i })).toHaveAttribute('href', '/projects');
+      expect(screen.getByRole('link', { name: /contacter/i })).toHaveAttribute('href', '/contact');
     });
 
     test('renders the hero with the name in its range', () => {

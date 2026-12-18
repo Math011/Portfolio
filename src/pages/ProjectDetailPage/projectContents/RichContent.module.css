@@ -88,12 +88,11 @@
   content: "";
   position: absolute;
   left: 8px;
-  top: 20px;
-  width: 8px;
-  height: 8px;
+  top: 21px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(217, 115, 45, 0.18);
+  background: var(--ink-soft);
 }
 
 .featureList strong {
@@ -116,6 +115,13 @@
 .lead strong {
   color: var(--ink);
   font-weight: 600;
+}
+
+/* Mot en gras DANS une description : garder la police du texte courant
+   (sinon il hérite du style serif 18px des titres de la liste). */
+.featureDesc strong {
+  font-family: inherit;
+  font-size: inherit;
 }
 
 /* -----------------------------------------------------------------------------

@@ -5,7 +5,7 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-103_tests-6E9F18?logo=vitest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-102_tests-6E9F18?logo=vitest&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-déployé-222222?logo=githubpages&logoColor=white)
 
 Portfolio personnel sur le thème du voyage et du road trip. Le visiteur défile à travers un paysage qui se déroule au scroll, et découvre les différentes "étapes" du parcours : qui je suis, mes projets, et comment me contacter.
@@ -60,7 +60,7 @@ cd Portfolio
 npm install
 
 # 3. Configurer les variables d'environnement
-cp .env .env.local
+cp .env.example .env.local
 # Puis ouvrir .env.local et remplir avec vos vraies clés
 ```
 
@@ -156,7 +156,7 @@ Portfolio/
 │
 ├── index.html                   # Template HTML (CSP, preloads, polices)
 ├── vite.config.js               # Configuration Vite + Vitest
-├── .env                         # Modèle des variables d'env (sans valeurs)
+├── .env.example                 # Modèle des variables d'env (sans valeurs)
 ├── package.json
 ├── README.md                    # Version anglaise
 └── README.fr.md                 # Version française
@@ -215,7 +215,7 @@ Create React App n'étant plus maintenu, ses dépendances internes accumulaient 
 
 ## 🧪 Tests
 
-Tests unitaires avec **Vitest** + **React Testing Library** (103 tests).
+Tests unitaires avec **Vitest** + **React Testing Library** (102 tests).
 
 ```bash
 npm test
@@ -223,7 +223,7 @@ npm test
 
 Couverture actuelle :
 - `useVideoScroll` (25 tests)
-- `ProjectDetailPage` (21 tests)
+- `ProjectDetailPage` (20 tests)
 - `RoadElement` menus (15 tests)
 - `ProjectsPage` (14 tests)
 - `AboutPage` (11 tests)

@@ -2,8 +2,10 @@ export const homeTranslations = {
   fr: {
     // HomeMenu
     welcome: "Bienvenue sur mon Portfolio",
-    developer: "Développeur Web",
+    developer: "Développeur Full-Stack",
     yourName: "Mathieu Raudin",
+    heroProjectsCta: "Voir mes projets",
+    heroContactCta: "Me contacter",
     
     // AboutMenu
     aboutTitle: "À propos de moi",
@@ -30,12 +32,14 @@ export const homeTranslations = {
   en: {
     // HomeMenu
     welcome: "Welcome to my Portfolio",
-    developer: "Web Developer",
+    developer: "Full-Stack Developer",
     yourName: "Mathieu Raudin",
+    heroProjectsCta: "See my projects",
+    heroContactCta: "Get in touch",
     
     // AboutMenu
     aboutTitle: "About Me",
-    aboutDescription: "Building, learning and exploring through sofware development",
+    aboutDescription: "Building, learning and exploring through software development.",
     aboutLink: "Learn more →",
 
     // ProjectsMenu
@@ -49,6 +53,7 @@ export const homeTranslations = {
     contactLink: "Get in touch →",
     
     // FinishMenu
+    finishKicker: "The end",
     finishTitle: "You've reached your destination!",
     finishSubtitle: "Thank you for exploring my portfolio",
     finishRestart: "Start the journey again",
