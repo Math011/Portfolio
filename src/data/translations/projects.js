@@ -157,7 +157,7 @@ export const projectsTranslations = {
     // ---------------------------------------------------------------------
     project4_title: "openDesk sur Kubernetes",
     project4_description: "Installation d'openDesk, une alternative européenne et open source à Microsoft 365 et Google Workspace, sur Kubernetes avec Helm.",
-    project4_fullDescription: "Pendant mon stage chez Solita à Tampere, j'ai installé openDesk, une suite collaborative open source soutenue par l'État allemand. L'objectif était de voir si elle peut remplacer Microsoft 365 / Azure ou Google Workspace / Gemini dans une entreprise. Je l'ai installée en local sur Kubernetes (k3s) avec Helm, j'ai documenté chaque étape, puis j'ai préparé une présentation de démonstration que Solita pourra réutiliser avec ses clients.",
+    project4_fullDescription: "Pendant mon stage chez <strong>Solita</strong> à Tampere, j'ai installé <strong>openDesk</strong>, une suite collaborative open source soutenue par l'État allemand. L'objectif était de voir si elle peut remplacer <strong>Microsoft 365 / Azure</strong> ou <strong>Google Workspace / Gemini</strong> dans une entreprise. Je l'ai installée en local sur <strong>Kubernetes (k3s)</strong> avec <strong>Helm</strong>, j'ai documenté chaque étape, puis j'ai préparé une présentation de démonstration que Solita pourra réutiliser avec ses clients.",
 
     project4_stackTitle: "Les applications installées",
     project4_stackColNeed: "Besoin",
@@ -252,9 +252,9 @@ export const projectsTranslations = {
     project4_con3_title: "Envoyer des mails à l'extérieur",
     project4_con3_desc: "Il faut un vrai nom de domaine, les bons enregistrements DNS (MX, SPF, DKIM, DMARC) et un port d'envoi ouvert chez l'hébergeur.",
 
-    project4_evalVerdict: "Mon avis : openDesk peut convenir à une entreprise qui veut quitter Microsoft 365. Les applications de chat, de visio, d'agenda et de fichiers sont faciles à prendre en main. Il existe aussi des applications mobiles (Nextcloud, Element), que je testerai une fois la suite en ligne. Il reste à voir, avec une vraie utilisation sur la durée, si des limites bloquantes apparaissent.",
+    project4_evalVerdict: "<strong>Mon avis :</strong> openDesk peut convenir à une entreprise qui veut quitter Microsoft 365. Les applications de chat, de visio, d'agenda et de fichiers sont faciles à prendre en main. Il existe aussi des applications mobiles (Nextcloud, Element), que je testerai une fois la suite en ligne. Il reste à voir, avec une vraie utilisation sur la durée, si des limites bloquantes apparaissent.",
     project4_resultTitle: "Résultat",
-    project4_resultText: "7 applications sur 8 fonctionnent en local (connexion, fichiers, bureautique, mail et agenda, chat, wiki, visio). Je les ai testées avec plusieurs comptes et depuis un second PC. La 8e, OpenProject, n'a pas pu être ajoutée : il ne restait pas assez de mémoire sur mon PC pour la faire tourner avec les 7 autres, et elle demande aussi un stockage compatible. Elle sera installée lors du passage sur une machine virtuelle dans un cloud européen. J'ai documenté chaque étape et chaque problème dans des guides d'installation et un journal de bord, pour pouvoir tout réinstaller de zéro.",
+    project4_resultText: "<strong>7 applications sur 8</strong> fonctionnent en local (connexion, fichiers, bureautique, mail et agenda, chat, wiki, visio). Je les ai testées avec plusieurs comptes et depuis un second PC. La 8e, <strong>OpenProject</strong>, n'a pas pu être ajoutée : il ne restait pas assez de mémoire sur mon PC pour la faire tourner avec les 7 autres, et elle demande aussi un stockage compatible. Elle sera installée lors du passage sur une machine virtuelle dans un cloud européen. J'ai documenté chaque étape et chaque problème dans des guides d'installation et un journal de bord, pour pouvoir tout réinstaller de zéro.",
 
     // Labels divers
     technologiesLabel: "Technologies",
@@ -417,7 +417,7 @@ export const projectsTranslations = {
     // ---------------------------------------------------------------------
     project4_title: "openDesk on Kubernetes",
     project4_description: "Installing openDesk, a European open-source alternative to Microsoft 365 and Google Workspace, on Kubernetes with Helm.",
-    project4_fullDescription: "During my internship at Solita in Tampere, I installed openDesk, an open-source workplace suite backed by the German government. The goal was to see whether it could replace Microsoft 365 / Azure or Google Workspace / Gemini in a company. I installed it locally on Kubernetes (k3s) with Helm, documented each step, then put together a demo presentation that Solita can reuse with its clients.",
+    project4_fullDescription: "During my internship at <strong>Solita</strong> in Tampere, I installed <strong>openDesk</strong>, an open-source workplace suite backed by the German government. The goal was to see whether it could replace <strong>Microsoft 365 / Azure</strong> or <strong>Google Workspace / Gemini</strong> in a company. I installed it locally on <strong>Kubernetes (k3s)</strong> with <strong>Helm</strong>, documented each step, then put together a demo presentation that Solita can reuse with its clients.",
 
     project4_stackTitle: "The installed applications",
     project4_stackColNeed: "Need",
@@ -512,9 +512,9 @@ export const projectsTranslations = {
     project4_con3_title: "Sending email outside",
     project4_con3_desc: "You need a real domain name, the right DNS records (MX, SPF, DKIM, DMARC) and an outgoing mail port open at the host.",
 
-    project4_evalVerdict: "My take: openDesk can work for a company that wants to move away from Microsoft 365. The chat, video, calendar and file apps are easy to pick up. There are also mobile apps (Nextcloud, Element), which I'll test once the suite is online. What's left is to see, with real use over time, whether any blocking issues show up.",
+    project4_evalVerdict: "<strong>My take:</strong> openDesk can work for a company that wants to move away from Microsoft 365. The chat, video, calendar and file apps are easy to pick up. There are also mobile apps (Nextcloud, Element), which I'll test once the suite is online. What's left is to see, with real use over time, whether any blocking issues show up.",
     project4_resultTitle: "Outcome",
-    project4_resultText: "7 out of 8 applications run locally (login, files, office suite, email and calendar, chat, wiki, video). I tested them with several accounts and from a second PC. The 8th, OpenProject, couldn't be added: my PC didn't have enough memory left to run it alongside the other 7, and it also needs compatible storage. It will be installed when the suite moves to a virtual machine in a European cloud. I documented every step and every problem in installation guides and a logbook, so the whole setup can be rebuilt from scratch.",
+    project4_resultText: "<strong>7 out of 8 applications</strong> run locally (login, files, office suite, email and calendar, chat, wiki, video). I tested them with several accounts and from a second PC. The 8th, <strong>OpenProject</strong>, couldn't be added: my PC didn't have enough memory left to run it alongside the other 7, and it also needs compatible storage. It will be installed when the suite moves to a virtual machine in a European cloud. I documented every step and every problem in installation guides and a logbook, so the whole setup can be rebuilt from scratch.",
 
     // Misc labels
     technologiesLabel: "Technologies",
