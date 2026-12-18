@@ -144,6 +144,8 @@
 
 .heroBlock {
   position: absolute;
+  /* Décalé vers le bas pour poser le texte sur la route plutôt que dans le ciel */
+  margin-top: 39vh;
   text-align: center;
   will-change: transform, opacity;
   transform-origin: center center;

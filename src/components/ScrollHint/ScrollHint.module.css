@@ -4,7 +4,7 @@
 
 .hint {
   position: fixed;
-  bottom: 28px;
+  bottom: 14px;
   left: 50%;
   transform: translate(-50%, 16px);
   z-index: 8;
@@ -68,7 +68,7 @@
 
 @media (max-width: 506px) {
   .hint {
-    bottom: 20px;
+    bottom: 12px;
     padding: 8px 14px;
     gap: 10px;
   }

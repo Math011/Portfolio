@@ -11,11 +11,21 @@ export const LanguageProvider = ({ children, defaultLanguage }) => {
     if (defaultLanguage && (defaultLanguage === 'fr' || defaultLanguage === 'en')) {
       return defaultLanguage;
     }
-    // Sinon, récupère la langue sauvegardée ou utilise l'anglais par défaut
+    // Sinon, récupère la langue choisie lors d'une visite précédente
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved && (saved === 'fr' || saved === 'en')) {
         return saved;
+      }
+    } catch (e) {}
+    // Première visite : français si le navigateur est en français,
+    // anglais pour tous les autres
+    try {
+      const browserLanguages = navigator.languages?.length
+        ? navigator.languages
+        : [navigator.language];
+      if (browserLanguages[0]?.toLowerCase().startsWith('fr')) {
+        return 'fr';
       }
     } catch (e) {}
     return 'en';
