@@ -27,7 +27,7 @@ const MockNotFoundPage = () => <div data-testid="not-found-page">404 - Page not 
 // =============================================================================
 
 const TestApp = () => (
-  <LanguageProvider>
+  <LanguageProvider defaultLanguage="fr">
     <Routes>
       <Route path="/" element={<MockHomePage />} />
       <Route path="/projects" element={<MockProjectsPage />} />
@@ -39,7 +39,7 @@ const TestApp = () => (
 );
 
 const NavigationTestApp = () => (
-  <LanguageProvider>
+  <LanguageProvider defaultLanguage="fr">
     <nav>
       <Link to="/">Home</Link>
       <Link to="/projects">Projects</Link>

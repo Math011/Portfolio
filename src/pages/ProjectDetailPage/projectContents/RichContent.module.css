@@ -118,6 +118,13 @@
   font-weight: 600;
 }
 
+/* Mot en gras DANS une description : garder la police du texte courant
+   (sinon il hérite du style serif 18px des titres de la liste). */
+.featureDesc strong {
+  font-family: inherit;
+  font-size: inherit;
+}
+
 /* -----------------------------------------------------------------------------
    TITRE DE SECTION
    ----------------------------------------------------------------------------- */

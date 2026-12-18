@@ -11,6 +11,7 @@ import { GITHUB_PROFILE } from '../../data/constants';
 // =============================================================================
 
 const firstProject = projects[0];
+const FIRST_ID = String(firstProject.id);
 const lastProject = projects[projects.length - 1];
 
 const renderPage = (projectId = '1', language = 'fr') => {
@@ -36,15 +37,16 @@ describe('ProjectDetailPage', () => {
   // ---------------------------------------------------------------------------
 
   describe('rendering', () => {
-    beforeEach(() => renderPage('1'));
+    beforeEach(() => renderPage(FIRST_ID));
 
     test('displays project title', () => {
       expect(screen.getByRole('heading', { level: 1 })).toBeInTheDocument();
     });
 
     test('displays technology tags', () => {
+      // getAllByText : un tag peut aussi apparaître dans la description du projet
       firstProject.tags.forEach(tag => {
-        expect(screen.getByText(tag)).toBeInTheDocument();
+        expect(screen.getAllByText(tag).length).toBeGreaterThan(0);
       });
     });
 
@@ -68,7 +70,7 @@ describe('ProjectDetailPage', () => {
 
   describe('gallery', () => {
     test('first thumbnail is selected by default', () => {
-      renderPage('1');
+      renderPage(FIRST_ID);
       
       const thumbnails = screen.getAllByRole('button', { name: /image \d+/i });
       expect(thumbnails[0]).toHaveAttribute('aria-pressed', 'true');
@@ -76,7 +78,7 @@ describe('ProjectDetailPage', () => {
 
     test('clicking thumbnail changes main image', async () => {
       const user = userEvent.setup();
-      renderPage('1');
+      renderPage(FIRST_ID);
       
       const thumbnails = screen.getAllByRole('button', { name: /image \d+/i });
       const mainImage = within(screen.getByTestId('main-project-image')).getByRole('img');
@@ -100,7 +102,7 @@ describe('ProjectDetailPage', () => {
 
   describe('navigation', () => {
     test('first project has no previous link', () => {
-      renderPage('1');
+      renderPage(FIRST_ID);
       expect(screen.queryByRole('link', { name: /précédent|previous/i })).not.toBeInTheDocument();
       expect(screen.getByRole('link', { name: /suivant|next/i })).toBeInTheDocument();
     });
@@ -123,7 +125,8 @@ describe('ProjectDetailPage', () => {
   // ---------------------------------------------------------------------------
 
   describe('external links', () => {
-    test.each(projects)('project $id GitHub link points to correct profile', (project) => {
+    // Les projets sans dépôt public (ex. openDesk, code du stage) n'ont pas de lien GitHub
+    test.each(projects.filter(p => p.githubLink))('project $id GitHub link points to correct profile', (project) => {
       renderPage(project.id.toString());
       
       const githubLinks = screen.getAllByRole('link', { name: /code|github/i });

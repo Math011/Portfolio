@@ -11,14 +11,14 @@ export const LanguageProvider = ({ children, defaultLanguage }) => {
     if (defaultLanguage && (defaultLanguage === 'fr' || defaultLanguage === 'en')) {
       return defaultLanguage;
     }
-    // Sinon, récupère la langue sauvegardée ou utilise le français par défaut
+    // Sinon, récupère la langue sauvegardée ou utilise l'anglais par défaut
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved && (saved === 'fr' || saved === 'en')) {
         return saved;
       }
     } catch (e) {}
-    return 'fr';
+    return 'en';
   });
 
   // Sauvegarde la langue dans localStorage
@@ -26,6 +26,8 @@ export const LanguageProvider = ({ children, defaultLanguage }) => {
     try {
       localStorage.setItem(STORAGE_KEY, language);
     } catch (e) {}
+    // Langue du document, pour les lecteurs d'écran et les moteurs de recherche
+    document.documentElement.lang = language;
   }, [language]);
 
   const toggleLanguage = () => {

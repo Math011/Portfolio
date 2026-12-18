@@ -21,6 +21,10 @@ export const SKILLS = {
     { name: 'MySQL',      icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg' },
     { name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
   ],
+  cloud: [
+    { name: 'Kubernetes', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg' },
+    { name: 'Helm',       icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg' },
+  ],
   testing: [
     // PHPUnit n'a pas d'icône Devicon claire. On laisse l'icon à null :
     // le SkillChip détecte ce cas et affiche le nom en style "puce texte"

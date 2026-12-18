@@ -40,7 +40,7 @@ const HUMAN_DELAY_MS = 4000;
 const renderContactPage = () => {
   return render(
     <MemoryRouter future={routerFuture}>
-      <LanguageProvider>
+      <LanguageProvider defaultLanguage="fr">
         <ContactPage />
       </LanguageProvider>
     </MemoryRouter>

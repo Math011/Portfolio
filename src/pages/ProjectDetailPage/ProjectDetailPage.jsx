@@ -38,7 +38,7 @@ const ProjectDetailPage = () => {
       <div className={`${styles.projectDetailPage}`}>
         <Header />
         <div className={styles.projectNotFound}>
-          <h1>Projet non trouvé</h1>
+          <h1>{t('projectNotFound')}</h1>
           <Link to="/projects" className={styles.backLink}>{t('backToProjects')}</Link>
         </div>
       </div>

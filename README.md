@@ -5,7 +5,7 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-103_tests-6E9F18?logo=vitest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-102_tests-6E9F18?logo=vitest&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-deployed-222222?logo=githubpages&logoColor=white)
 
 A personal portfolio built around a travel and road-trip theme. Visitors scroll through a landscape that unfolds as they go, discovering each "stop" along the journey: who I am, my projects, and how to get in touch.
@@ -59,7 +59,7 @@ cd Portfolio
 npm install
 
 # 3. Set up environment variables
-cp .env .env.local
+cp .env.example .env.local
 # Then open .env.local and fill in your real keys
 ```
 
@@ -155,7 +155,7 @@ Portfolio/
 │
 ├── index.html                   # HTML template (CSP, preloads, fonts)
 ├── vite.config.js               # Vite + Vitest configuration
-├── .env                         # Environment variable template (no values)
+├── .env.example                 # Environment variable template (no values)
 ├── package.json
 ├── README.md                    # English version
 └── README.fr.md                 # French version
@@ -214,7 +214,7 @@ Create React App is no longer maintained, and its internal dependencies kept rai
 
 ## 🧪 Testing
 
-Unit tests with **Vitest** + **React Testing Library** (103 tests).
+Unit tests with **Vitest** + **React Testing Library** (102 tests).
 
 ```bash
 npm test
@@ -222,7 +222,7 @@ npm test
 
 Current coverage:
 - `useVideoScroll` (25 tests)
-- `ProjectDetailPage` (21 tests)
+- `ProjectDetailPage` (20 tests)
 - `RoadElement` menus (15 tests)
 - `ProjectsPage` (14 tests)
 - `AboutPage` (11 tests)

@@ -20,7 +20,7 @@ const ProjectCard = ({ project, index, t }) => {
       </div>
 
       <div className={styles.cardContent}>
-        <p className={styles.cardKicker}>— Projet {num}</p>
+        <p className={styles.cardKicker}>— {t('projectKicker')} {num}</p>
         <h2 className={styles.cardTitle}>{t(project.titleKey)}</h2>
         <p className={styles.cardDesc}>{t(project.descriptionKey)}</p>
 
